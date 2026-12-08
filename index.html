@@ -114,13 +114,48 @@
           ChromaGram stores game state in the app's local preferences, including
           your current level, lives, board progress, tutorial status, and
           ad-removal purchase entitlements. This information is used to save
-          progress and apply the features you purchased. We do not operate an
-          account system or a server that receives your game progress.
+          progress and apply the features you purchased. If you choose Google
+          sign-in, your progress may also be stored in Firebase Cloud Firestore
+          as described below.
         </p>
         <p>
           Local app data may be removed when you clear the app's storage or
           uninstall it. Device backup or restore features may preserve or
           restore some app data according to your device settings.
+        </p>
+      </section>
+
+      <section>
+        <h2>Google sign-in and cloud saves</h2>
+        <p>
+          Signing in with Google is optional. If you choose it, Firebase
+          Authentication receives and processes your Google account
+          identifiers, such as your account ID, email address, and available
+          profile information, to authenticate you. ChromaGram uses your
+          Firebase user ID to associate your game progress with your account.
+        </p>
+        <p>
+          When cloud sync is enabled, your current level, remaining lives,
+          puzzle-board marks, and save timestamp are stored in Cloud Firestore
+          under your account. The data is used only to restore and sync your game
+          progress across devices. If a cloud save and a device save differ,
+          the app asks which save you want to keep.
+        </p>
+        <p>
+          You can sign out in the app; this stops future sync on that device but
+          does not delete the cloud save. To request deletion of your Firebase
+          account and associated cloud progress, contact us at the address
+          below. Local game progress remains on your device unless you clear
+          app storage or uninstall the app.
+        </p>
+        <p>
+          Firebase services are provided by Google and process information as
+          described in
+          <a href="https://firebase.google.com/support/privacy">
+            Firebase's privacy and security information
+          </a>
+          and
+          <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
         </p>
       </section>
 
